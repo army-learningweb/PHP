@@ -1,0 +1,50 @@
+#wrapper{
+    max-width: 1170px;
+    height: auto;
+    margin: 0px auto;
+}
+#header,#footer{
+    padding: 20px;
+    background-color: #130f40;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+#content{
+    min-height: 550px;
+    background-color: gainsboro;
+    padding: 20px;
+}
+.logo{
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+ul#main-menu{
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    margin-left: 30px;
+}
+
+ul#main-menu li a{
+    padding: 5px 15px;
+    text-decoration: none;
+    color: white;
+}
+
+#header p{
+    float: right;
+    margin: 0;
+    padding: 0;
+}
+
+#header .box{
+    display: flex;
+}
+
+h1{
+    padding: 0;
+    margin: 0;
+}

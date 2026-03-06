@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+.bg-dark {
+    background-color: #212529;
+}
+
+#wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    height: 620px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    background-color: black;
+    padding: 20px 35px 20px 35px;
+    color: white;
+    border-radius: 10px;
+    width: 310px;
+}
+
+form h1 {
+    font-size: 35px;
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #00A83F;
+}
+
+form .input-group {
+    box-sizing: border-box;
+    position: relative;
+}
+
+form input {
+    box-sizing: border-box;
+    padding: 16px 10px;
+    width: 100%;
+    background-color: transparent;
+    border: 2px solid #212529;
+    outline: none;
+    border-radius: 5px;
+    color: white;
+    margin-bottom: 13px;
+    transition: all 0.2s ease-in-out;
+}
+
+form label{
+    position: absolute;
+    left: 7px;
+    transform: translateY(37%);
+    color: gray;
+    pointer-events: none;
+    padding: 5px 10px;
+    transition: all 0.2s ease-in-out;
+} 
+
+form input:focus{
+    border: 2px solid #00A83F;
+}
+
+form input:focus + label,
+form input:not(:placeholder-shown) + label{
+    transform: translateY(-50%);
+    background-color: black;
+    font-size: 12px;
+    color: #00A83F;
+}
+
+.btn-register,.btn-login,.btn-retrieve,.btn-re-pass{
+    background-color: #212529;
+    border: 1px solid #00A83F;
+    font-size: 16px;
+    outline: none;
+    border: none;
+    width: 100%;
+    padding: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    transition: all 0.2s ease-in-out;
+    margin-bottom: 13px;
+}
+
+.btn-register:hover{
+    color: black;
+    background-color: #00A83F;
+}
+
+.btn-login:hover{
+    color: black;
+    background-color: #00A83F;
+}
+
+.btn-retrieve:hover{
+    color: black;
+    background-color: #00A83F;
+}
+
+.btn-re-pass:hover{
+    color: black;
+    background-color: #00A83F;
+}
+
+form .input-group p{
+    font-size: 12px;
+    margin: 0;
+    padding: 2px;
+    color: red;
+    position: absolute;
+    left: 8px;
+    top: 0;
+    transform: translateY(-50%);
+    color: red;
+    background-color: black;
+    padding: 0 5px;
+}
+
+p{
+    color: red;
+    text-align: center;
+    margin: 5px 0 15px 0;
+}
+
+p.success{
+    color: #00A83F;
+    font-size: 14px;
+}
+
+.box a{
+display: inline-block;
+text-align: center;
+width: 100%;
+font-size: 20px;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #00A83F !important;
+    /* Màu bạn muốn khi active */
+    border-color: #00A83F !important;
+    color: #fff !important;
+    font-weight: bold;
+}

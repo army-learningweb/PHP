@@ -1,0 +1,94 @@
+body {
+    background-color: #130f40;
+}
+
+#wrapper {
+    max-width: 960px;
+    height: 600px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+form#login-form {
+    border: 1px solid black;
+    padding: 20px;
+    background-color: #ffffff;
+    width: 280px;
+    border-radius: 5px;
+}
+
+form#login-form .input-group {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+form#login-form label {
+    position: absolute;
+    top: 0;
+    left: 3px;
+    transform: translateY(50%);
+    color: gray;
+    background-color: white;
+    padding: 0 10px;
+    pointer-events: none;
+    transition: all 0.2s;
+}
+
+form#login-form h2 {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 2rem;
+}
+
+form#login-form input {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid black;
+    outline: none;
+    border-radius: 5px;
+}
+
+form#login-form input:focus {
+    border: 1px solid #130f40;
+
+}
+
+form#login-form input:focus+label,
+form#login-form input:not(:placeholder-shown)+label {
+    font-size: 12px;
+    transform: translateY(-40%);
+    color: #192a56;
+}
+
+form#login-form #btn-login {
+    background-color: #192a56;
+    border: none;
+    outline: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+form#login-form a {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    color: #130f40;
+}
+
+p {
+    color: red;
+}
+
+form#login-form input#remember_me{
+    display: inline-block;
+    width: 20px;
+}

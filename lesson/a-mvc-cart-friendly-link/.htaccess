@@ -1,0 +1,24 @@
+RewriteEngine On
+# Home
+RewriteRule ^home/([a-zA-Z0-9-_]+).html$ index.php?mod=home&controllers=index
+
+# Pages 
+RewriteRule ^page/([a-zA-Z0-9-_]+)-([0-9]+)\.html$ index.php?mod=pages&controller=index&page=$2&slug=$1
+
+# Products
+RewriteRule ^product/([a-zA-Z0-9-_]+)-([0-9]+)\.html$ index.php?mod=product&controller=index&id=$2&slug=$1
+
+# Products details
+RewriteRule ^product/details/([a-zA-Z0-9-_]+)-([0-9]+)\.html$ index.php?mod=product&controller=index&action=details&id=$2&slug=$1
+
+# Cart
+RewriteRule ^cart/([a-zA-Z0-9-_]+)\.html$ index.php?mod=cart&controller=index
+
+# Add Cart
+RewriteRule ^add/cart/([a-zA-Z0-9-_]+)-([0-9]+)\.html$ index.php?mod=cart&controller=index&id=$2&slug=$1
+
+# Checkout
+RewriteRule ^check/([a-zA-Z0-9-_]+)\.html$ index.php?mod=cart&controller=index&action=checkout
+
+# Thank
+RewriteRule ^check/done/([a-zA-Z0-9-_]+)\.html$ index.php?mod=cart&controller=index&action=thank
