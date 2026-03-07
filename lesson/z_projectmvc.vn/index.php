@@ -1,5 +1,5 @@
 <?php
-//  * app folder path
+//  * Đường dẫn của ứng dụng
 $app_path = dirname(__FILE__);
 define('APPPATH', $app_path);
 

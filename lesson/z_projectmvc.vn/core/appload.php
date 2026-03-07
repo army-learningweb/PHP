@@ -17,7 +17,6 @@ require CONFIGPATH . DIRECTORY_SEPARATOR . 'autoload.php';
 require LIBPATH . DIRECTORY_SEPARATOR . 'database.php';
 
 // Require core base
-
 require COREPATH . DIRECTORY_SEPARATOR . 'base.php';
 
 if (is_array($autoload)) {
