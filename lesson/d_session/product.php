@@ -1,6 +1,9 @@
 <?php
+// bật session
 session_start();
 
-// Lấy giá trị của sesion
+// Khởi tạo một session
 $_SESSION['username'] = 'DucVy';
+
+// Chuyển hướng
 header('location: home.php');
